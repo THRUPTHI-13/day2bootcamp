@@ -20,4 +20,6 @@ b=30;
 console.log(b);
 
 const c=30;
+window.c =80;
 console.log(c);
+window.console.log("c");
