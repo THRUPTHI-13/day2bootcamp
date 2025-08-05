@@ -1,0 +1,22 @@
+defer -download script once html is downloaded 
+async- both html and java script will run parallel
+
+var- it is a datatype which is global. And when it is called before the declaration of the variable it will give the value undefined has the value. it will not give the error.
+To remove this we have modified it and have added the two new this let and console.
+ 
+let-is a datatype. we will get error if called reference error
+we use to give error for using the variable without declaring them.
+
+
+when we add a link in our page to remove the underline then in style write this in the head:        a{
+            text-decoration: none;
+            color: brown;
+        }
+ this is to have underline when we keep over that:
+      a:hover{
+            text-decoration: underline;
+        }
+and for backgroung color in style write:body{
+            background-color: rgb(198, 226, 245);
+            padding: 40px;
+        }

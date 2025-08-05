@@ -1,0 +1,40 @@
+/* univarcal */
+*{
+    color: blueviolet;
+}
+
+/* tag selector */
+p{
+    color: greenyellow;
+}
+
+h1{
+    border: 1px solid red;
+    /* padding 20px*/
+    /*padding: 20px 40px 80px 50px;*/
+    padding: 30px 60px;
+    margin: 40px;
+}
+#a{
+    color: olivedrab;
+}
+
+
+.b{
+    color: darkslategray;
+}
+
+li:nth-child(2) {
+    color: rgb(64, 37, 185);
+    font-size: 40px;
+}
+h1::after{
+    content: " this is way to sleepy";
+    color: lime;
+    font-size: 25px;
+}
+
+h1::first-letter{
+    font-size: 80px;
+    color: darkolivegreen;
+}

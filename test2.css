@@ -1,0 +1,29 @@
+*{
+    color: darkmagenta;
+}
+
+.b{
+    color: aquamarine;
+    font-size: 50px;
+}
+
+#a{
+    color:magenta;
+    font-size: 30px;
+}
+h1{
+    border: 10px solid green;
+    padding: 30px 40px 10px;
+}
+h1::first-letter{
+    color: mediumblue;
+    font-size: 80px;
+}
+h1::after{
+    color: lightcoral;
+    content: "This is after h1";
+}
+li:nth-child(2) {
+    color: rgb(37, 185, 59);
+    font-size: 40px;
+}
